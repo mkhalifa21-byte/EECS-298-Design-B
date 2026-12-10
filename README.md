@@ -134,6 +134,7 @@ Copy `mobilenet.bit`, `mobilenet.hwh`, the `.bin` files and `pynq_run.py` to one
 ## Demo
 
 Demo video of Design B running on the KR260: https://drive.google.com/file/d/1z45T0pz3olQ7KdnOTuHwj1Z6ZkdcdGEj/view?usp=sharing
+
 Board run: 250 MHz, 51.86 ms per image, bit-exact against the C model, top-1 class 505.
 <img width="879" height="670" alt="285d1bca-6cd8-45cd-9aa3-874ac8e43776" src="https://github.com/user-attachments/assets/80d61a65-9bd3-45dd-95d1-9f53d3022fd3" />
 
